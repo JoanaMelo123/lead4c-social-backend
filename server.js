@@ -48,9 +48,14 @@ app.get("/api/posts", auth, async (req, res) => {
   res.json(posts);
 });
 
+app.get("/", (req, res) => {
+  res.send("🚀 API online e a funcionar!");
+});
+
 const PORT = process.env.PORT || 4000;
 app.listen(PORT, () => {
   console.log(`Backend running on port ${PORT}`);
 });
+
 
 
